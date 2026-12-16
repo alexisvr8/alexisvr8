@@ -19,11 +19,6 @@ For the past 2+ years I've led and built the integrations between an AI-powered 
 - **Import file generation:** **Google Apps Script** tools that build bulk-import files for ERPs (e.g. Oracle Fusion AP Invoice Interface)
 - **AI data extraction:** prompt engineering for invoice OCR → structured JSON, to improve the data that reaches the ERP
 
-**Currently**
-- 🎓 Studying Software Development Engineering (Tecmilenio, starting 2027)
-- 📚 Strengthening JavaScript / TypeScript, next up: React, databases and backend
-- ☁️ Learning cloud computing (AWS, Docker)
-
 </details>
 
 ---
@@ -33,12 +28,6 @@ For the past 2+ years I've led and built the integrations between an AI-powered 
 - **Integraciones con ERPs:** flujos en **n8n** con APIs REST, webhooks y mapeo de JSON, desde el relevamiento hasta el go-live
 - **Archivos de importación:** herramientas en **Google Apps Script** que generan archivos de carga masiva para ERPs (ej.: Oracle Fusion AP Invoice Interface)
 - **Extracción de datos con IA:** prompt engineering sobre OCR de facturas → JSON estructurado, para mejorar la calidad de los datos que llegan al ERP
-
-### 🌱 Actualmente
-
-- 🎓 Estudiando **Ingeniería en Desarrollo de Software** (Tecmilenio, desde 2027)
-- 📚 Afianzando **JavaScript / TypeScript**; lo próximo: React, bases de datos y backend
-- ☁️ Aprendiendo computación en la nube (AWS, Docker)
 
 ### 🧰 Stack
 
